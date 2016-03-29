@@ -1,6 +1,10 @@
 To determine the available languages:
 https://api.github.com/repos/RocketRider/Suicidal-thoughts-content/branches
 
+Use API v3:
+`Accept: application/vnd.github.v3+json`
+
+
 The result should look like this:
 `[`
 `{`
